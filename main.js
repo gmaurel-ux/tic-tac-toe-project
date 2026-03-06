@@ -11,6 +11,9 @@ console.log(teamChose);
 
 const pawnGrid = ["", "", "", "", "", "", "", "", ""];
 
+document.addEventListener("DOMContentLoaded", () => {
+    
+})
 for (let i = 0; i < buttons.length; i++) {
 	buttons[i].addEventListener("click", () => {
 		if (pawnGrid[i] === "") {

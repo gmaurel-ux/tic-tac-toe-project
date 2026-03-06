@@ -7,7 +7,7 @@ body {
 }
 header {
 	display: flex;
-	flex-direction: space-between;
+	flex-direction: row;
 	justify-content: space-between;
 	align-items: center;
 	width: 25%;
@@ -15,6 +15,9 @@ header {
 main {
 	display: flex;
 	flex-direction: column;
+}
+h4 {
+	margin: 0;
 }
 .group-btn-sec {
 	display: grid;
@@ -65,8 +68,8 @@ button {
 	flex-direction: row;
 	justify-content: center;
 	align-items: center;
-	gap: 30px;
 	margin-top: 30px;
+    gap: 10px;
 }
 #group-score-x {
 	display: flex;
@@ -75,8 +78,8 @@ button {
 	align-items: center;
 	gap: 10px;
 	background-color: var(--lightblue);
-	width: 30%;
-    height: 60%;
+	width: 80px;
+	border-radius: 10px;
 }
 #group-score-ties {
 	display: flex;
@@ -85,16 +88,16 @@ button {
 	align-items: center;
 	gap: 10px;
 	background-color: var(--silver);
-	width: 30%;
-	height: 60%;
+	width: 80px;
+	border-radius: 10px;
 }
 #group-score-o {
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
-    padding: 10px;
+    align-items: center;
 	gap: 10px;
 	background-color: var(--lightyellow);
-	width: 96px;
-    border-radius: 10px;
+	width: 80px;
+	border-radius: 10px;
 }
