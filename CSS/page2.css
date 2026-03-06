@@ -1,0 +1,100 @@
+body {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	height: 90vh;
+}
+header {
+	display: flex;
+	flex-direction: space-between;
+	justify-content: space-between;
+	align-items: center;
+	width: 25%;
+}
+main {
+	display: flex;
+	flex-direction: column;
+}
+.group-btn-sec {
+	display: grid;
+	justify-content: center;
+	grid-template-columns: repeat(3, 10vh);
+	grid-template-rows: repeat(3, 10vh);
+	gap: 30px;
+}
+button {
+	width: 12vh;
+	height: 12vh;
+	border-radius: 15px;
+	background-color: #1f3641;
+	box-shadow: 0px -8px 0px 0px #10212a inset;
+	border: none;
+	cursor: pointer;
+}
+.btn-reset {
+	background-color: #a8bfc9;
+	width: 5vh;
+	height: 5vh;
+	border-radius: 10px;
+	box-shadow: none;
+}
+.symb-turn {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	background-color: #1f3641;
+	box-shadow: 0px -4px 0px 0px #10212a inset;
+	border-radius: 10px;
+	width: 10vh;
+	height: 5vh;
+	color: var(--silver);
+	gap: 10px;
+}
+.piont-croix {
+	content: url(../assets/croix.svg);
+	width: 70%;
+}
+.piont-rond {
+	content: url(../assets/rond.svg);
+	width: 70%;
+}
+.sec-scrore-board {
+	display: flex;
+	flex-direction: row;
+	justify-content: center;
+	align-items: center;
+	gap: 30px;
+	margin-top: 30px;
+}
+#group-score-x {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	background-color: var(--lightblue);
+	width: 30%;
+    height: 60%;
+}
+#group-score-ties {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+	background-color: var(--silver);
+	width: 30%;
+	height: 60%;
+}
+#group-score-o {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+    padding: 10px;
+	gap: 10px;
+	background-color: var(--lightyellow);
+	width: 96px;
+    border-radius: 10px;
+}
