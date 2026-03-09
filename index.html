@@ -48,23 +48,29 @@
 					/>
 				</svg>
 			</article>
-			<form class="form-pick-player">
-				<article class="article-pick-player">
-					<h3>PICK PLAYER 1’S MARK</h3>
-					<div class="radios">
-						<input type="radio" name="radios" id="croix" value="croix" checked />
-						<input type="radio" name="radios" id="rond" value="rond" />
-					</div>
-					<p>REMEMBER : X GOES FIRST</p>
-				</article>
+			<form class="form-pick-player article-pick-player">
+				<h3>PICK PLAYER 1’S MARK</h3>
+				<div class="radios">
+					<input
+						type="radio"
+						name="radios"
+						id="croix"
+						value="croix"
+						checked
+						required
+					/>
+					<input type="radio" name="radios" id="rond" value="rond" required />
+				</div>
+				<p>REMEMBER : X GOES FIRST</p>
+				<div class="pick-player-btn">
+					<button class="btn-new-game-cpu" type="submit">
+						NEW GAME (VS CPU)
+					</button>
+					<button class="btn-new-game-player" type="submit">
+						NEW GAME (VS PLAYER)
+					</button>
+				</div>
 			</form>
-
-			<button class="btn-new-game-cpu" type="submit">
-				<a href="./game-mode-cpu.html">NEW GAME (VS CPU)</a>
-			</button>
-			<button class="btn-new-game-player" type="submit">
-				<a href="./page2.html">NEW GAME (VS PLAYER)</a>
-			</button>
 		</main>
 		<script src="home.js"></script>
 	</body>

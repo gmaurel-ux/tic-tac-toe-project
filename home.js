@@ -1,16 +1,11 @@
 const $form = document.querySelector("form");
 
-let teamChose = "round";
 $form.addEventListener("submit", (e) => {
 	e.preventDefault();
 	let data = new FormData($form);
 	let radios = data.get("radios");
-	teamChose = radios;
 
-    localStorage.clear();
-    localStorage.setItem("teamChose", teamChose);
+	localStorage.setItem("teamChose", radios);
 
-	if ($form.checkValidity()) {
-		window.location.href = "page2.html?select=x";
-	}
+	window.location.href = "page2.html?select=x";
 });

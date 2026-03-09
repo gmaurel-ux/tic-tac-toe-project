@@ -56,7 +56,7 @@
 						fill="#A8BFC9"
 					/>
 				</svg>
-                <p>turn</p>
+				<p>turn</p>
 			</div>
 			<button class="btn-reset">
 				<svg
@@ -88,20 +88,46 @@
 				<button id="pawn-btn" class="btn-8"></button>
 				<button id="pawn-btn" class="btn-9"></button>
 			</section>
-            <section class="sec-scrore-board">
-                <div id="group-score-x">
-                    <span>X (P2)</span>
-                    <h4 id="score-x">0</h4>
-                </div>
-                <div id="group-score-ties">
-                    <span>TIES</span>
-                    <h4 id="score-ties">0</h4>
-                </div>
-                <div id="group-score-o">
-                    <span>O (P1)</span>
-                    <h4 id="score-o">0</h4>  
-                </div>
-            </section>
+			<dialog open id="dialog-1">
+				<article class="article-dialog-win">
+					<p class="P-win-player">PLAYER 1 WINS!</p>
+					<div class="svg-h-row">
+						<svg
+							width="32"
+							height="32"
+							viewBox="0 0 32 32"
+							fill="none"
+							xmlns="http://www.w3.org/2000/svg"
+						>
+							<path
+								fill-rule="evenodd"
+								clip-rule="evenodd"
+								d="M31.7412 15.8706C31.7412 7.10551 24.6357 0 15.8706 0C7.10551 0 0 7.10551 0 15.8706C0 24.6357 7.10551 31.7412 15.8706 31.7412C24.6357 31.7412 31.7412 24.6357 31.7412 15.8706ZM9.4048 15.8706C9.4048 12.2996 12.2996 9.4048 15.8706 9.4048C19.4416 9.4048 22.3364 12.2996 22.3364 15.8706C22.3364 19.4416 19.4416 22.3364 15.8706 22.3364C12.2996 22.3364 9.4048 19.4416 9.4048 15.8706Z"
+								fill="#F2B137"
+							/>
+						</svg>
+						<h1 class="h1-rond-win">TAKES THE ROUND</h1>
+					</div>
+					<div>
+						<button class="btn-quit-game">QUIT</button>
+						<button class="btn-nex-round">NEXT ROUND</button>
+					</div>
+				</article>
+			</dialog>
+			<section class="sec-scrore-board">
+				<div id="group-score-x">
+					<span>X (P2)</span>
+					<h4 id="score-x">0</h4>
+				</div>
+				<div id="group-score-ties">
+					<span>TIES</span>
+					<h4 id="score-ties">0</h4>
+				</div>
+				<div id="group-score-o">
+					<span>O (P1)</span>
+					<h4 id="score-o">0</h4>
+				</div>
+			</section>
 		</main>
 	</body>
 	<script src="main.js"></script>
